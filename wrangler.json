@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "portfolio-cd-dani",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "eb2f3a28-7333-4ef2-b1cb-6d354099c5de",
+			"database_name": "portfolio-d1"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
